@@ -1,0 +1,5 @@
+settings.toml
+secrets.py
+._*
+.DS_Store
+__pycache__/

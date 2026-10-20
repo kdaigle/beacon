@@ -1,0 +1,322 @@
+{
+  "captured_date": "2026-10-20",
+  "source_volume_label": "CIRCUITPY",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 49,
+      "sha256": "2e3896eea717266adae3f8a2836e6efd3b5852dfcd536e3a0be232f6c8e2ded6"
+    },
+    {
+      "path": "code.py",
+      "bytes": 4473,
+      "sha256": "19a08d393f14fd4ff24ea382302cb1a647ed2e25a4cff1ec9b3bebf2d8f0cd04"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\bdf.mpy",
+      "bytes": 2315,
+      "sha256": "7059fcb8ebb982ab75aa5d53eb1cac2464474c02b4f80f449435b8bf39eb96a9"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\bitmap_font.mpy",
+      "bytes": 684,
+      "sha256": "dd0dca2ecd28e4ba8c6945a0db1afc0bf5100330a898ade4d71221327a1a067f"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\glyph_cache.mpy",
+      "bytes": 491,
+      "sha256": "d68138548be96ab4eee46d4ec9be368c446a3ceb38ce999b95d062ad09740c2c"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\lvfontbin.mpy",
+      "bytes": 2754,
+      "sha256": "b82b49a2c581f52cc0ba258486b9ddc5117d1de4ebe785b121a1fca084d6698c"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\pcf.mpy",
+      "bytes": 3872,
+      "sha256": "7bf92c727959de3c09bee5ccf7848e6b06dcc32db510ed8943b099a085542dad"
+    },
+    {
+      "path": "lib\\adafruit_bitmap_font\\ttf.mpy",
+      "bytes": 822,
+      "sha256": "e43f12fe70b44c6cea99754aae2161b886d37f5ca72fb345ad9c8e81a707d6ac"
+    },
+    {
+      "path": "lib\\adafruit_debouncer.mpy",
+      "bytes": 2027,
+      "sha256": "cec1b9dda0fe0a2a4c01ff81b697f3c29e87fa1ad35a232c43933cd3bf0745d2"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\__init__.mpy",
+      "bytes": 4414,
+      "sha256": "a7eb113f6fa152950d270d25cde1af3cf1713010a23dd54cb8bcad1c6932edb7"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\bitmap_label.mpy",
+      "bytes": 7817,
+      "sha256": "ca8a391a4fc8e6d8dc5131e66cebaad3c956018374c6c45bf69e44850da56edb"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\label.mpy",
+      "bytes": 3568,
+      "sha256": "a9dcb0fd38ded1fa445dcdeb0754ea61e9250719fe8360da142e4fc23e01a174"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\outlined_label.mpy",
+      "bytes": 325,
+      "sha256": "ce2966c797be3a9829804029d3e77ea49f485ce81b98915ad0978d73f8c50001"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\scrolling_label.mpy",
+      "bytes": 331,
+      "sha256": "8bd7a5383967621993d50d058d6e2dbb24b9491d1487b021108f2299318c89b2"
+    },
+    {
+      "path": "lib\\adafruit_display_text\\text_box.mpy",
+      "bytes": 3058,
+      "sha256": "9d71407cf288fd6393c83b264a662c04c3df4fb9a633f93bed43ba3c1fc418fa"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\__init__.mpy",
+      "bytes": 74,
+      "sha256": "7950f6b7dba4305792a6326bf22261d733dcab160cf06920c8a510ae4ed66459"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\adafruit_esp32spi_socketpool.mpy",
+      "bytes": 2952,
+      "sha256": "e35b73137b7c3ff9b483dc9efcb425fe29dd014fe36acb2a40e6ce09ee4c0a7b"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\adafruit_esp32spi_wifimanager.mpy",
+      "bytes": 3658,
+      "sha256": "853205514814c7dbeba4b7cb5c2ea4ac39641231a0fb848c675756c9f6bc6116"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\adafruit_esp32spi.mpy",
+      "bytes": 12290,
+      "sha256": "914a26fe6a2dccfcaa8f7726a2c61765052706efd5a313f247fd5d4077f5d400"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\digitalio.mpy",
+      "bytes": 1763,
+      "sha256": "91a2df91da002d2ff84612b3c56dd5794b300f1c84e6611c1fb1158dd5f78f3f"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\PWMOut.mpy",
+      "bytes": 1048,
+      "sha256": "6646d3177b39457cc88d19973416ae6c3370c79d6002d56da51dd61764f54137"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\socketpool.mpy",
+      "bytes": 87,
+      "sha256": "64d244bb2e4aa27313eb4873685dc37d67784d16edc5b649009de5053653423f"
+    },
+    {
+      "path": "lib\\adafruit_esp32spi\\wifimanager.mpy",
+      "bytes": 89,
+      "sha256": "eb142509102587f96addc214eeb6ccc2b9fd2e8bf664048f082f9504b8a36afd"
+    },
+    {
+      "path": "lib\\adafruit_fakerequests.mpy",
+      "bytes": 517,
+      "sha256": "bd749c10fc4471ede4e50589f2dbadc151fb71a1017e406575278038cde45c50"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\__init__.mpy",
+      "bytes": 987,
+      "sha256": "cd21df7ecee1178cf4b07ad7a06c54cd0a5adc382629e931fa00746809aec958"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\bmp\\__init__.mpy",
+      "bytes": 1070,
+      "sha256": "581d69e17726c2c3232f83767f4bb12d9d29add7aa17e69abb214364927c5537"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\bmp\\indexed.mpy",
+      "bytes": 1665,
+      "sha256": "d8b4f77aa8f0ac9d3820f00fa64804c709de94c8835ba50259dcb1a3b0de2edb"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\bmp\\negative_height_check.mpy",
+      "bytes": 150,
+      "sha256": "0d5bff2d29572d91c60feefcaf897f0dd845229c63e3a483f1e20489e34c4ae3"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\bmp\\truecolor.mpy",
+      "bytes": 1349,
+      "sha256": "d490f6e240ebdcbef6bc95160a365538f02ca5821e577adc85e9ea4353829a22"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\displayio_types.mpy",
+      "bytes": 331,
+      "sha256": "a587ee45f71ffff456744ddecd1cf084be548a953d487b45540a17d5031a36f5"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\gif.mpy",
+      "bytes": 1708,
+      "sha256": "e742af25b87e3595e3e32c230e3f3667c2e07867bab3836b4d609f44202b49a7"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\jpg.mpy",
+      "bytes": 597,
+      "sha256": "192f2f0a393ef8e54c8577b015c6472f6f4e3000e3e9e41f42ba9023074146f2"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\png.mpy",
+      "bytes": 2544,
+      "sha256": "489f3b263eb2095121f7403179e82b29119f0f46dc54e9a996c8a70011f8d94e"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\__init__.mpy",
+      "bytes": 1211,
+      "sha256": "c92ca20c311a8fec5dafaf913fa0125c457a5886151b2193f1a1430f51d3ee32"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\pbm_ascii.mpy",
+      "bytes": 465,
+      "sha256": "214440e7e216b22c1b0d5e223a769fb380a4738cdd7ff368706c2df902047566"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\pbm_binary.mpy",
+      "bytes": 631,
+      "sha256": "3fc48d082bcb94f990dc1733d243730176b574a9188f2e7eba131fdbb4a5181e"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\pgm\\__init__.mpy",
+      "bytes": 577,
+      "sha256": "0a60a5dcd4ee54df32394492c1d75d1efedbb5a135e2e984fa867753da4bab98"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\pgm\\ascii.mpy",
+      "bytes": 807,
+      "sha256": "7d9201fe50b32481d34461b72494152edfa0a1f9550634acc5d6059a8511d2ec"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\pgm\\binary.mpy",
+      "bytes": 669,
+      "sha256": "02960320485217cc19229e1c97704d42d397e9d16aee1ba9ea9759af91b9ada6"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\ppm_ascii.mpy",
+      "bytes": 909,
+      "sha256": "8d9889a5df2c9875fb301107a886c332e886e050c8abaea1a84b54d94901f510"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\pnm\\ppm_binary.mpy",
+      "bytes": 736,
+      "sha256": "0bdf36400df33e0690e2aeab77c8c0d1cbfb69165473a01f084fadff36e43b90"
+    },
+    {
+      "path": "lib\\adafruit_imageload\\tilegrid_inflator.mpy",
+      "bytes": 1019,
+      "sha256": "bf8b215b2f72d0806773cefba5d3878069b695691683539e6fcf84c4be5d215c"
+    },
+    {
+      "path": "lib\\adafruit_io\\__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lib\\adafruit_io\\adafruit_io_errors.mpy",
+      "bytes": 398,
+      "sha256": "4c54a5e1c4a0269581c4fd936f23b6bfcaa2fe12a14fd981dce6c020cb32b261"
+    },
+    {
+      "path": "lib\\adafruit_io\\adafruit_io.mpy",
+      "bytes": 7976,
+      "sha256": "87bc58efa094dbef1ecc94aad6255f85c665cf9ce12f673a72b70c414f4f7c75"
+    },
+    {
+      "path": "lib\\adafruit_matrixportal\\__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lib\\adafruit_matrixportal\\graphics.mpy",
+      "bytes": 439,
+      "sha256": "481169e6825cc305deca36e9f53394d05f2bd9dfe04a45984e21df7d1be41c2a"
+    },
+    {
+      "path": "lib\\adafruit_matrixportal\\matrix.mpy",
+      "bytes": 2002,
+      "sha256": "1e9fec262526d2033956f92866ba0b9fd64f38c1acf6c29be64ba2b1922ce5ce"
+    },
+    {
+      "path": "lib\\adafruit_matrixportal\\matrixportal.mpy",
+      "bytes": 1952,
+      "sha256": "cda5eee7f1a6cfd278300f5a69f6c36b68cb74f4af359550629c84da0da2ceca"
+    },
+    {
+      "path": "lib\\adafruit_matrixportal\\network.mpy",
+      "bytes": 817,
+      "sha256": "f9fa36f4ac385e5a2ccb816eaceedc81722f489ab874873a09f66f11ea4a92f0"
+    },
+    {
+      "path": "lib\\adafruit_minimqtt\\__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lib\\adafruit_minimqtt\\adafruit_minimqtt.mpy",
+      "bytes": 12988,
+      "sha256": "a2194057004b811b212279bcdadaecbd3c3708587e2f0014097830c425f42f9a"
+    },
+    {
+      "path": "lib\\adafruit_minimqtt\\matcher.mpy",
+      "bytes": 845,
+      "sha256": "a8af91c7ab690baa531a40caa7a89cf9d609a31f337490674ee5f69341ddffa7"
+    },
+    {
+      "path": "lib\\adafruit_portalbase\\__init__.mpy",
+      "bytes": 5661,
+      "sha256": "259880545e7329f977ab10ea31ad971c997ddb225bde4d71c6d2841bc7f9b44f"
+    },
+    {
+      "path": "lib\\adafruit_portalbase\\graphics.mpy",
+      "bytes": 1791,
+      "sha256": "b2cda5a59b2f20893876aec9a71948753f7d583570bf1c7eb532df5dc5f14d0d"
+    },
+    {
+      "path": "lib\\adafruit_portalbase\\network.mpy",
+      "bytes": 9528,
+      "sha256": "f6052584a54c958b29eec7dd2094d27062e92cdb15dd58b2f26218526a90f6e8"
+    },
+    {
+      "path": "lib\\adafruit_portalbase\\wifi_coprocessor.mpy",
+      "bytes": 968,
+      "sha256": "c43b6cf20601bb7ea24e6df510d9214c99f7148516d4dc47ca6d06d7aa16bdc9"
+    },
+    {
+      "path": "lib\\adafruit_portalbase\\wifi_esp32s2.mpy",
+      "bytes": 806,
+      "sha256": "859f97688ffa52f3dd5ee79b8e7b9c9434ef9ea2f9da461076dba4b17e2909b5"
+    },
+    {
+      "path": "lib\\adafruit_requests.mpy",
+      "bytes": 7022,
+      "sha256": "0e1816c851f1e967c2b316a59583b2ed537a2c749218b5357c108e5b3f2b5163"
+    },
+    {
+      "path": "lib\\adafruit_ticks.mpy",
+      "bytes": 694,
+      "sha256": "9dfd31513d5c201430708eeb8deb430ca091a0cd46ccb02a2468e5f9341709d7"
+    },
+    {
+      "path": "lib\\neopixel.mpy",
+      "bytes": 1315,
+      "sha256": "ccae7eee47d7a8f4e6e44f478c49a57a437c15daf926e9fadd2235be4b35aa9b"
+    },
+    {
+      "path": "sd\\placeholder.txt",
+      "bytes": 57,
+      "sha256": "3ed6f9ed83decf1634c68aa0b270988be63912f74373ff7649c5fcafdffd9269"
+    }
+  ]
+}
